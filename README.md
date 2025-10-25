@@ -12,6 +12,7 @@ For 5 extra points:
 3. Added music and sound effects
 4. Added new sprites and animations
 5. Added new player behaviors and scripted item pickups (wall-jump)
+
 6. Added game menu 
 
 
