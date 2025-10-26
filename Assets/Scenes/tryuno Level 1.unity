@@ -128194,12 +128194,20 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1754471058223972345, guid: 32042f26c2be34443b490607db5e96d8, type: 3}
+      propertyPath: hasMantisClaw
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754471058223972345, guid: 32042f26c2be34443b490607db5e96d8, type: 3}
       propertyPath: wallJumpOff.x
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1754471058223972345, guid: 32042f26c2be34443b490607db5e96d8, type: 3}
       propertyPath: wallJumpOff.y
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754471058223972345, guid: 32042f26c2be34443b490607db5e96d8, type: 3}
+      propertyPath: wallJumpClimb.x
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1754471058223972345, guid: 32042f26c2be34443b490607db5e96d8, type: 3}
       propertyPath: wallJumpClimb.y
@@ -128259,11 +128267,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8882529397292782581, guid: 32042f26c2be34443b490607db5e96d8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 30.6
+      value: -0.9
       objectReference: {fileID: 0}
     - target: {fileID: 8882529397292782581, guid: 32042f26c2be34443b490607db5e96d8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -17.7
+      value: -1.97
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
