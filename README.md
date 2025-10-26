@@ -10,10 +10,12 @@ For 5 extra points:
 1. Added multiple levels
 2. Added smooth look down/up feature
 3. Added music and sound effects
+4. Added ladder physics
 4. Added new sprites and animations
 5. Added new player behaviors and scripted item pickups (wall-jump)
 
 6. Added game menu 
+7. Added signs that work and read properly
 
 
 ## References
